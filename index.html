@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>VELOTURI · Reserve Your Allocation</title>
+<meta name="description" content="Forged carbon — no two pairs alike. The first run opens to a reserved list, before it opens to anyone else. Reserve your VELOTURI allocation.">
+
+<!-- Favicons -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#060607">
+
+<!-- Canonical + social share -->
+<link rel="canonical" href="https://veloturi.co/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VELOTURI">
+<meta property="og:title" content="VELOTURI — Reserve Your Allocation">
+<meta property="og:description" content="Forged carbon — no two pairs alike. The first run opens to a reserved list, before it opens to anyone else.">
+<meta property="og:url" content="https://veloturi.co/">
+<meta property="og:image" content="https://veloturi.co/assets/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VELOTURI Forged Carbon sunglasses under a spotlight — Reserve your allocation.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VELOTURI — Reserve Your Allocation">
+<meta name="twitter:description" content="Forged carbon — no two pairs alike. The first run opens to a reserved list, before it opens to anyone else.">
+<meta name="twitter:image" content="https://veloturi.co/assets/og-share.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Saira:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reserve.css">
+</head>
+<body>
+
+<div class="stage" id="stage" data-screen-label="Reserve Allocation">
+
+  <!-- immersive backdrop — the spotlit frame -->
+  <div class="bg">
+    <video class="bg__img" id="heroVid" autoplay muted loop playsinline preload="auto"
+           poster="assets/frame-spotlit.png">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="veil"></div>
+  <div class="bone"></div>
+  <div class="scan"></div>
+
+  <!-- top bar -->
+  <header class="bar">
+    <div class="bar__mark"><img src="assets/wordmark.png" alt="VELOTURI"></div>
+    <div class="bar__meta">Forged Carbon Series<br><b>By Reservation</b></div>
+  </header>
+
+  <!-- hero copy -->
+  <main class="hero">
+    <div class="hero__ey"><i></i> Forged Carbon Series</div>
+    <h1 class="hero__h1">
+      <span class="ln"><span>Reserve your</span></span>
+      <span class="ln"><span><em>allocation.</em></span></span>
+    </h1>
+    <p class="hero__sub">Forged carbon — no two pairs alike. The first run opens to a reserved list, before it opens to anyone else.</p>
+    <div class="hero__cta">
+      <button class="btn" id="openBtn">
+        Reserve Allocation
+        <svg class="btn__arw" width="20" height="9" viewBox="0 0 20 9" fill="none"><path d="M0 4.5H18M18 4.5L14.2 1M18 4.5L14.2 8" stroke="currentColor" stroke-width="1.3"/></svg>
+      </button>
+    </div>
+    <div class="hero__note">No payment today — reservation only.</div>
+  </main>
+
+  <!-- status footer removed -->
+
+  <!-- reserve panel / form -->
+  <section class="panel">
+    <div class="card">
+      <div class="card__grip"></div>
+      <div class="card__head">
+        <div>
+          <div class="card__ey"><i></i> Reservation</div>
+          <h2 class="card__h2">Reserve your place.</h2>
+        </div>
+        <button class="card__close" id="closeBtn" aria-label="Close">&times;</button>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <div class="field">
+          <label class="field__lab" for="f_name">Full name</label>
+          <input id="f_name" name="name" type="text" autocomplete="name" placeholder="Your full name">
+        </div>
+
+        <div class="field">
+          <label class="field__lab" for="f_email">Email address</label>
+          <input id="f_email" name="email" type="email" autocomplete="email" placeholder="Where we confirm your allocation">
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label class="field__lab">Your car <span class="opt">· Optional</span></label>
+            <div class="sel" id="sel_make">
+              <input type="hidden" name="make">
+              <button type="button" class="sel__btn">
+                <span class="lbl">Select make</span>
+                <svg class="sel__chev" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+              </button>
+              <div class="sel__menu">
+                <button type="button" class="sel__opt" data-v="Porsche">Porsche</button>
+                <button type="button" class="sel__opt" data-v="Ferrari">Ferrari</button>
+                <button type="button" class="sel__opt" data-v="Lamborghini">Lamborghini</button>
+                <button type="button" class="sel__opt" data-v="McLaren">McLaren</button>
+                <button type="button" class="sel__opt" data-v="Aston Martin">Aston Martin</button>
+                <button type="button" class="sel__opt" data-v="Mercedes-AMG">Mercedes-AMG</button>
+                <button type="button" class="sel__opt" data-v="BMW M">BMW M</button>
+                <button type="button" class="sel__opt" data-v="Audi Sport">Audi Sport</button>
+                <button type="button" class="sel__opt" data-v="Bentley">Bentley</button>
+                <button type="button" class="sel__opt" data-v="Maserati">Maserati</button>
+                <button type="button" class="sel__opt" data-v="Lotus">Lotus</button>
+                <button type="button" class="sel__opt" data-v="Pagani">Pagani</button>
+                <button type="button" class="sel__opt" data-v="Koenigsegg">Koenigsegg</button>
+                <button type="button" class="sel__opt" data-v="Other">Other</button>
+                <button type="button" class="sel__opt" data-v="Prefer not to say">Prefer not to say</button>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__lab" for="f_model">Model <span class="opt">· Optional</span></label>
+            <input id="f_model" name="model" type="text" placeholder="e.g. 911 GT3 Touring">
+          </div>
+        </div>
+
+        <input type="text" class="hp-field" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="form__err" id="formErr" role="alert"></div>
+
+        <div class="form__foot">
+          <button class="submit" type="submit" id="submitBtn">
+            <span class="lbl">Confirm Reservation
+              <span class="submit__spin"></span>
+              <svg class="btn__arw" width="20" height="9" viewBox="0 0 20 9" fill="none"><path d="M0 4.5H18M18 4.5L14.2 1M18 4.5L14.2 8" stroke="currentColor" stroke-width="1.3"/></svg>
+            </span>
+          </button>
+          <p class="form__priv">We only write to you about your reservation.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- confirmation -->
+  <section class="done">
+    <div class="done__inner">
+      <img class="done__mark" src="assets/wordmark.png" alt="VELOTURI">
+      <div class="done__ey"><i></i> Reservation Confirmed</div>
+      <h2 class="done__h2">You're on the list.</h2>
+      <p class="done__sub">Your place is held for the first run. We'll write to you before it opens to anyone else — with first sight of the forged carbon, no two alike.</p>
+      <div class="done__card">
+        <div class="done__cell">
+          <div class="done__k">Reference</div>
+          <div class="done__v" id="doneRef">VT-RSV-————</div>
+        </div>
+        <div class="done__cell">
+          <div class="done__k">Placed</div>
+          <div class="done__v" id="doneDate">—</div>
+        </div>
+        <div class="done__cell">
+          <div class="done__k">Status</div>
+          <div class="done__v">Reserved</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- live reservation toast -->
+  <div class="toast" id="toast">
+    <div class="toast__mono" id="toastMono">AS</div>
+    <div class="toast__tx">
+      <div class="toast__name"><b id="toastName">Alan S.</b> reserved an allocation</div>
+      <div class="toast__meta"><span class="toast__live"></span><span id="toastMeta">Zürich · just now</span></div>
+    </div>
+  </div>
+
+</div>
+
+<script src="reserve.js"></script>
+</body>
+</html>
